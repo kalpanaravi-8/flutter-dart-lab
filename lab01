@@ -218,8 +218,8 @@ void main() {
   int friends = 4;
 
   int totalPrice = pricePerSnack * quantity;
-  int eachGets = quantity ~/ friends; // integer division
-  int leftoverSnacks = quantity % friends; // remainder
+  int eachGets = quantity ~/ friends; 
+  int leftoverSnacks = quantity % friends; 
 
   print('Snack          : $snackName');
   print('Quantity       : $quantity @ ₹$pricePerSnack each');
